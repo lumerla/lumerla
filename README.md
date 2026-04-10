@@ -1,14 +1,15 @@
-## 🧠 Sobre mí
+## 🧠 About Me
 
-Estudiante de Análisis de Datos (Universidad de Buenos Aires), con experiencia en educación y un fuerte interés en el análisis e interpretación de datos para la toma de decisiones.
+Data Analysis student at the University of Buenos Aires, with a background in education
+and a strong interest in data analysis and interpretation for decision-making.
 
-## 💼 Competencias
+## 💼 Skills
 
 - Python · SQL · Excel
-- Visualización de datos
-- Análisis exploratorio
-- Comunicación de resultados
+- Data Visualization
+- Exploratory Data Analysis
+- Results Communication
 
-## 🚀 Actualmente
+## 🚀 Currently
 
-Desarrollando proyectos de análisis de datos y fortaleciendo habilidades en herramientas técnicas.
+Building data analysis projects and strengthening technical skills.
