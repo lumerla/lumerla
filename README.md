@@ -1,7 +1,7 @@
 ## 🧠 About Me
 
-Data Analyst with a background in education, transitioning into data-driven decision-making. 
-I combine technical rigor in data cleaning and database querying with the ability to translate complex findings into clear, actionable insights.
+Data Analyst specializing in data cleaning, relational database querying, and exploratory analysis. 
+Focused on transforming raw datasets into structured insights and clear visualizations for data-driven decision-making.
 
 ## 💼 Technical Stack
 
