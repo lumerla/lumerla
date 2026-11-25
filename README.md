@@ -1,15 +1,14 @@
 ## 🧠 About Me
 
-Data Analysis student at the University of Buenos Aires, with a background in education
-and a strong interest in data analysis and interpretation for decision-making.
+Data Analyst with a background in education, transitioning into data-driven decision-making. 
+I combine technical rigor in data cleaning and database querying with the ability to translate complex findings into clear, actionable insights.
 
-## 💼 Skills
+## 💼 Technical Stack
 
-- Python · SQL · Excel
-- Data Visualization
-- Exploratory Data Analysis
-- Results Communication
+- **Databases & Querying:** SQL (BigQuery, CTEs, window functions)
+- **Programming & Analysis:** Python (Pandas, NumPy), Excel, Google Sheets
+- **Visualization & Reporting:** Exploratory Data Analysis (EDA), Dashboarding, Data Storytelling
 
 ## 🚀 Currently
 
-Building data analysis projects and strengthening technical skills.
+Building and developing end-to-end portfolio projects focused on business metrics and operational efficiency.
